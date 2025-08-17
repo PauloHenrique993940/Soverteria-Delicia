@@ -1,0 +1,138 @@
+/* =================== RESET & TOKENS =================== */
+:root {
+  --rose: #ff6f91;
+  --rose-600: #e65c73;
+  --rose-100: #ffe4ec;
+  --cream: #fff9f3;
+  --mint: #a8e6cf;
+  --mint-100: #d1f8e8;
+  --yellow: #ffe082;
+  --yellow-100: #fff3cd;
+  --blue: #b3e5fc;
+  --blue-100: #e1f5fe;
+  --bg: #faf7f4;
+  --text: #2b2b2b;
+  --muted: #6b6b6b;
+  --card: #ffffff;
+  --shadow: 0 8px 24px rgba(255, 111, 145, 0.15);
+  --radius: 14px;
+  --radius-sm: 10px;
+  --radius-lg: 22px;
+   --sunshine: #78b30c;   /* amarelo vivo, ensolarado */
+  --lime: #06D6A0;       /* verde refrescante, neutro */
+  --orange: #6fff1ca8;     /* laranja alegre e energético */
+  --sky: #118AB2;        /* azul vibrante, contraste legal */
+  --cream: #F0F0F0
+}
+
+* {
+  box-sizing: border-box;
+}
+html, body {
+  height: 100%;
+}
+body {
+  margin: 0;
+  font-family: 'Poppins', system-ui, sans-serif;
+  background: radial-gradient(circle at top left, var(--cream), var(--bg));
+  color: var(--text);
+  line-height: 1.6;
+}
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: var(--radius-sm);
+}
+button {
+  font: inherit;
+  transition: 0.25s ease;
+}
+
+/* =================== NAVBAR =================== */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  color: #fff;
+  padding: 0.75rem 1rem;
+  box-shadow: var(--shadow);
+}
+.brand {
+  font-family: 'Pacifico', cursive;
+  font-size: 1.3rem;
+}
+.brand .logo {
+  background: var(--yellow);
+  color: var(--rose);
+}
+.search {
+  background: rgba(255, 255, 255, 0.3);
+}
+.search input::placeholder {
+  color: #fffdfc;
+}
+.chip {
+  background: var(--mint-100);
+}
+.chip[aria-pressed="true"] {
+  background: var(--mint);
+}
+
+/* =================== HERO =================== */
+.promo-card {
+  background: radial-gradient(circle at top left, var(--yellow-100), var(--cream)),
+    url('https://images.unsplash.com/photo-1565958011703-44e7eaeae6f0?q=80&w=1400&auto=format&fit=crop') center/cover;
+  border: 4px solid var(--rose-100);
+}
+.promo-badge {
+  background: var(--mint);
+  color: var(--text);
+}
+.promo-cta button {
+  background: var(--rose);
+}
+
+/* =================== CARDS =================== */
+.card {
+  border: 3px solid transparent;
+  background: linear-gradient(var(--card), var(--card)) padding-box,
+    linear-gradient(135deg, var(--rose-100), var(--mint-100), var(--blue-100)) border-box;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 24px rgba(255, 111, 145, 0.2);
+}
+.card .full {
+  background: var(--mint);
+  color: var(--text);
+}
+.card .outline {
+  border-color: var(--rose);
+  color: var(--rose);
+}
+
+/* =================== CARRINHO =================== */
+.cart-panel {
+  border: 3px solid var(--rose-100);
+}
+
+/* =================== SOBRE =================== */
+.about .box {
+  border: 3px dashed var(--yellow);
+}
+
+/* =================== FOOTER =================== */
+footer {
+  background: var(--rose-100);
+}
+.pay-icons span {
+  background: var(--blue-100);
+}
+
+/* =================== ANIMAÇÕES =================== */
+button:hover,
+.chip:hover {
+  transform: scale(1.05);
+}
